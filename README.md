@@ -5,6 +5,6 @@
 - 👯 I’m looking to collaborate on  IOT
 - 🤔 I’m looking for help with learing IOT.
 - 💬 Ask me about anything you want.
-- 📫 How to reach me: dingxian-ctgi@qq.com  
+- 📫 How to reach me: dingxian-ctgu@qq.com  
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
